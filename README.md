@@ -1,2 +1,45 @@
-# retinalyze
-Fundus image analysis app for diabetic retinopathy diagnosis support. Developed as part of the Team Project course at Warsaw University of Technology.
+<div align="center">
+
+# 👁️ Retinalyze
+
+**Fundus image analysis app for diabetic retinopathy diagnosis support**
+
+![Status](https://img.shields.io/badge/status-in%20development-yellow)
+![Python](https://img.shields.io/badge/python-3.11-blue)
+<!-- ![PyTorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c)
+![License](https://img.shields.io/badge/license-TBD-lightgrey) -->
+
+Developed as part of the **Team Project** course at the **Warsaw University of Technology**.
+
+</div>
+
+---
+
+## 📋 Table of Contents
+
+- [About](#-about)
+<!--
+- [Features](#-features)
+- [How It Works](#%EF%B8%8F-how-it-works)
+- [AI Models](#-ai-models)
+- [Architecture](#%EF%B8%8F-architecture)
+- [Tech Stack](#%EF%B8%8F-tech-stack)
+- [Repository Structure](#-repository-structure)
+- [Getting Started](#-getting-started)
+- [Team](#-team)
+- [Contributing](#-contributing)
+- [Disclaimer](#%EF%B8%8F-disclaimer)
+-->
+
+## 🔬 About
+
+**Retinalyze** is a web application that analyzes eye fundus images for signs of **diabetic retinopathy (DR)**. Using the uploaded images, the app:
+
+1. assesses **image quality**,
+2. classifies **DR severity** using pretrained AI models,
+3. highlights **regions of interest (ROI)** with suggested lesions,
+4. generates a **demonstration examination report**.
+
+The project uses **off-the-shelf pretrained models** without any additional training or fine-tuning.
+
+## ✨ More coming soon...
