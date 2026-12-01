@@ -15,7 +15,7 @@ Developed as part of the **Team Project** course at the **Warsaw University of T
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [About](#-about)
 <!--
@@ -31,7 +31,7 @@ Developed as part of the **Team Project** course at the **Warsaw University of T
 - [Disclaimer](#%EF%B8%8F-disclaimer)
 -->
 
-## 🔬 About
+## About
 
 **Retinalyze** is a web application that analyzes eye fundus images for signs of **diabetic retinopathy (DR)**. Using the uploaded images, the app:
 
@@ -42,4 +42,4 @@ Developed as part of the **Team Project** course at the **Warsaw University of T
 
 The project uses **off-the-shelf pretrained models** without any additional training or fine-tuning.
 
-## ✨ More coming soon...
+## More coming soon...
