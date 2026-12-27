@@ -42,4 +42,18 @@ Developed as part of the **Team Project** course at the **Warsaw University of T
 
 The project uses **off-the-shelf pretrained models** without any additional training or fine-tuning.
 
+## Running
+
+Requires [Node.js](https://nodejs.org/) 22.12 or newer.
+
+```
+cd frontend
+npm install
+npm run dev
+```
+
+Then open the address shown in the terminal (by default http://localhost:5173).
+
+For now you can load fundus images (JPG/PNG), switch between them, zoom and pan. The AI analysis is not connected yet.
+
 ## More coming soon...
